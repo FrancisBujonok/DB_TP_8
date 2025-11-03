@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\leona\\OneDrive\\Documentos\\Ejercicios de Programacion\\Menu Gestion de envio\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA8AE3-5185-461B-951E-5054F36D96EA}|Menu Gestion de envio\\Menu Gestion de envio.csproj|c:\\users\\leona\\onedrive\\documentos\\ejercicios de programacion\\menu gestion de envio\\menu gestion de envio\\formcrearconductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1CAA8AE3-5185-461B-951E-5054F36D96EA}|Menu Gestion de envio\\Menu Gestion de envio.csproj|solutionrelative:menu gestion de envio\\formcrearconductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA8AE3-5185-461B-951E-5054F36D96EA}|Menu Gestion de envio\\Menu Gestion de envio.csproj|c:\\users\\leona\\onedrive\\documentos\\ejercicios de programacion\\menu gestion de envio\\menu gestion de envio\\formcrearconductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1CAA8AE3-5185-461B-951E-5054F36D96EA}|Menu Gestion de envio\\Menu Gestion de envio.csproj|solutionrelative:menu gestion de envio\\formcrearconductor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1CAA8AE3-5185-461B-951E-5054F36D96EA}|Menu Gestion de envio\\Menu Gestion de envio.csproj|c:\\users\\leona\\onedrive\\documentos\\ejercicios de programacion\\menu gestion de envio\\menu gestion de envio\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1CAA8AE3-5185-461B-951E-5054F36D96EA}|Menu Gestion de envio\\Menu Gestion de envio.csproj|solutionrelative:menu gestion de envio\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormCrearConductor.cs",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\Documentos\\Ejercicios de Programacion\\Menu Gestion de envio\\Menu Gestion de envio\\FormCrearConductor.cs",
+              "RelativeDocumentMoniker": "Menu Gestion de envio\\FormCrearConductor.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\Documentos\\Ejercicios de Programacion\\Menu Gestion de envio\\Menu Gestion de envio\\FormCrearConductor.cs",
+              "RelativeToolTip": "Menu Gestion de envio\\FormCrearConductor.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAWwFcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T21:37:29.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormCrearConductor.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\Documentos\\Ejercicios de Programacion\\Menu Gestion de envio\\Menu Gestion de envio\\FormCrearConductor.cs",
+              "RelativeDocumentMoniker": "Menu Gestion de envio\\FormCrearConductor.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\Documentos\\Ejercicios de Programacion\\Menu Gestion de envio\\Menu Gestion de envio\\FormCrearConductor.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Menu Gestion de envio\\FormCrearConductor.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T21:11:15.575Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\leona\\OneDrive\\Documentos\\Ejercicios de Programacion\\Menu Gestion de envio\\Menu Gestion de envio\\Form1.cs",
+              "RelativeDocumentMoniker": "Menu Gestion de envio\\Form1.cs",
+              "ToolTip": "C:\\Users\\leona\\OneDrive\\Documentos\\Ejercicios de Programacion\\Menu Gestion de envio\\Menu Gestion de envio\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Menu Gestion de envio\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-03T21:10:34.715Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

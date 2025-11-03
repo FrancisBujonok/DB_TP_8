@@ -1,0 +1,7 @@
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Menu Gestion de envio\Menu Gestion de envio\obj\Debug\net8.0-windows\Menu_Gestion_de_envio.Form1.resources
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Menu Gestion de envio\Menu Gestion de envio\obj\Debug\net8.0-windows\Menu_Gestion_de_envio.FormOpcionCreacion.resources
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Menu Gestion de envio\Menu Gestion de envio\obj\Debug\net8.0-windows\Menu Gestion de envio.csproj.GenerateResource.cache
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Menu Gestion de envio\Menu Gestion de envio\obj\Debug\net8.0-windows\Menu Gestion de envio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Menu Gestion de envio\Menu Gestion de envio\obj\Debug\net8.0-windows\Menu Gestion de envio.AssemblyInfoInputs.cache
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Menu Gestion de envio\Menu Gestion de envio\obj\Debug\net8.0-windows\Menu Gestion de envio.AssemblyInfo.cs
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Menu Gestion de envio\Menu Gestion de envio\obj\Debug\net8.0-windows\Menu Gestion de envio.csproj.CoreCompileInputs.cache
