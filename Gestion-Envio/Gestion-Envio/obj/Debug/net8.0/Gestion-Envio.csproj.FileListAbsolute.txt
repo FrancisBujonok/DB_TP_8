@@ -1,0 +1,14 @@
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\bin\Debug\net8.0\Gestion-Envio.deps.json
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\bin\Debug\net8.0\Gestion-Envio.runtimeconfig.json
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\bin\Debug\net8.0\Gestion-Envio.dll
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\bin\Debug\net8.0\Gestion-Envio.pdb
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\Gestion-Envio.csproj.AssemblyReference.cache
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\Gestion-Envio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\Gestion-Envio.AssemblyInfoInputs.cache
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\Gestion-Envio.AssemblyInfo.cs
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\Gestion-Envio.csproj.CoreCompileInputs.cache
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\Gestion-Envio.dll
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\refint\Gestion-Envio.dll
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\Gestion-Envio.pdb
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\Gestion-Envio.genruntimeconfig.cache
+C:\Users\leona\OneDrive\Documentos\Ejercicios de Programacion\Gestion-Envio\Gestion-Envio\obj\Debug\net8.0\ref\Gestion-Envio.dll
